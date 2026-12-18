@@ -17,8 +17,8 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: <DOCKERHUB_USERNAME>/food-ordering-frontend:1.0.0
-          imagePullPolicy: Always
+          image: food-ordering-frontend:1.0.0
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
               name: http

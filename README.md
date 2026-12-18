@@ -172,3 +172,12 @@ for i in $(seq 1 90); do
   sleep 2
 done
 ```
+
+---
+
+## Live Access URLs & Verification Evidence (Kind Cluster)
+- **Application (Frontend + API Proxy)**: `http://localhost:30080`
+- **Prometheus UI**: `http://localhost:30090`
+- **Grafana UI**: `http://localhost:30300` (`admin` / `admin`)
+- **Verification Output**: [`evidence/verification-output.md`](evidence/verification-output.md)
+- **Screenshots**: [`evidence/screenshots/`](evidence/screenshots/)
