@@ -1,18 +1,18 @@
 # Pull Request: Online Food Ordering System — Kubernetes Deployment & Monitoring
 
 ## Student Details
-- **Name**: <YOUR_FULL_NAME>
-- **University Roll Number**: <YOUR_ROLL_NUMBER>
-- **Forked Repository URL**: <YOUR_GITHUB_FORK_URL>
+- **Name**: Ayoush Bhatnagar
+- **University Roll Number**: 202401100400062
+- **GitHub Repository URL**: https://github.com/bhatnagarayoush1010-svg/online-food-ordering
 
 ## Deployment Details
-- **Kubernetes Cluster**: <Minikube / Kind / Docker Desktop>
+- **Kubernetes Cluster**: Kind (`food-ordering`)
 - **Namespace**: `food-ordering`
-- **Frontend Image**: `<DOCKERHUB_USERNAME>/food-ordering-frontend:1.0.0`
-- **Backend Image**: `<DOCKERHUB_USERNAME>/food-ordering-backend:1.0.0`
-- **Application URL**: `http://<NODE_IP>:30080` (or `http://localhost:8081` via port-forward)
-- **Prometheus URL**: `http://<NODE_IP>:30090`
-- **Grafana URL**: `http://<NODE_IP>:30300`
+- **Frontend Image**: `food-ordering-frontend:1.0.0`
+- **Backend Image**: `food-ordering-backend:1.0.0`
+- **Application URL**: `http://localhost:30080`
+- **Prometheus URL**: `http://localhost:30090`
+- **Grafana URL**: `http://localhost:30300`
 
 ## Summary of Completed Tasks
 ### Q1: Containerization & Kubernetes Deployment
